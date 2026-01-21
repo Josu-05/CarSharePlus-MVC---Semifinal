@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="CarSharePlusMobileExtended.Pages.LoginPage"
+             Title="Iniciar Sesión">
+
+    <VerticalStackLayout Padding="20" Spacing="15">
+        <Entry Placeholder="Correo" Text="{Binding Correo}" />
+        <Entry Placeholder="Contraseña" IsPassword="True" Text="{Binding Password}" />
+        <Button Text="Ingresar" Command="{Binding IniciarSesionCommand}" />
+        <Label Text="{Binding ErrorMessage}" TextColor="Red" />
+    </VerticalStackLayout>
+</ContentPage>
